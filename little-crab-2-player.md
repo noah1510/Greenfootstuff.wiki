@@ -12,4 +12,4 @@ There are also some powerups that either boost/buff your everyone else or the Lo
 * Crab
 * Lobster
 * [Worm](https://github.com/noah1510/Greenfootstuff/wiki/lc2p---worm-class)
-* Powerup
+* [Powerup](https://github.com/noah1510/Greenfootstuff/wiki/lc2p---powerup-class)
