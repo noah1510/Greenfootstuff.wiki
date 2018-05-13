@@ -3,7 +3,7 @@ The worm class is very simple.
 
 ### Constructor
 ```Java
-public Worm(){
+    public Worm(){
         image1 = new GreenfootImage("worm1.png");
         image2 = new GreenfootImage("worm1_1.png");
         setImage(image1);
@@ -14,7 +14,7 @@ The constructor doesn't need an argument because it simply creates 2 images and 
 
 ### act
 ```Java
-public void act(){
+    public void act(){
         counter++;
         switchImage();
 
@@ -24,7 +24,7 @@ The act method simply increments the counter by one and then calls the switchIma
 
 ### switchImage
 ```Java
-private void switchImage(){
+    private void switchImage(){
         if (getImage() == image1) {
             if(counter == 15){
                 setImage(image2);
